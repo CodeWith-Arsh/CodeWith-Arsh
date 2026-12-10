@@ -48,16 +48,6 @@ just chat wrappers.
 
 ## 📌 Featured Projects
 
-<div align="center">
-
-[![ImAgriStat](https://github-readme-stats.vercel.app/api/pin/?username=CodeWith-Arsh&repo=imagristat&theme=tokyonight&hide_border=true)](https://github.com/CodeWith-Arsh/imagristat)
-[![EmployeeManagement](https://github-readme-stats.vercel.app/api/pin/?username=CodeWith-Arsh&repo=EmployeeManagement&theme=tokyonight&hide_border=true)](https://github.com/CodeWith-Arsh/EmployeeManagement)
-
-[![dotnet-microservices](https://github-readme-stats.vercel.app/api/pin/?username=CodeWith-Arsh&repo=dotnet-microservices&theme=tokyonight&hide_border=true)](https://github.com/CodeWith-Arsh/dotnet-microservices)
-[![orders-api](https://github-readme-stats.vercel.app/api/pin/?username=CodeWith-Arsh&repo=orders-api&theme=tokyonight&hide_border=true)](https://github.com/CodeWith-Arsh/orders-api)
-
-</div>
-
 - **[ImAgriStat](https://imagristat.com)** — free statistics app for field trials and plant breeding, 20 experimental designs and 8 mean-separation tests, running R in the browser via webR/Shinylive.
 - **EmployeeManagement** — full-stack employee management system on .NET, ASP.NET Core Web API, EF Core, SQL Server and Angular.
 - **dotnet-microservices** — CRUD across microservices built with .NET.
@@ -83,12 +73,15 @@ just chat wrappers.
 ## 📊 GitHub Analytics
 
 <p align="center">
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=CodeWith-Arsh&show_icons=true&theme=tokyonight&hide_border=true" />
-<img width="48%" src="https://streak-stats.demolab.com?user=CodeWith-Arsh&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=CodeWith-Arsh&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=CodeWith-Arsh&theme=tokyonight&no-frame=true&row=1&column=7" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CodeWith-Arsh/CodeWith-Arsh/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CodeWith-Arsh/CodeWith-Arsh/output/github-contribution-grid-snake.svg">
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/CodeWith-Arsh/CodeWith-Arsh/output/github-contribution-grid-snake.svg">
+</picture>
 </p>
 
 ---
