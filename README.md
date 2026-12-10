@@ -49,9 +49,13 @@ just chat wrappers.
 ## 📌 Featured Projects
 
 - **[ImAgriStat](https://imagristat.com)** — free statistics app for field trials and plant breeding, 20 experimental designs and 8 mean-separation tests, running R in the browser via webR/Shinylive.
-- **EmployeeManagement** — full-stack employee management system on .NET, ASP.NET Core Web API, EF Core, SQL Server and Angular.
-- **dotnet-microservices** — CRUD across microservices built with .NET.
-- **orders-api** — order management REST API in C#.
+- **[DocIntel](https://github.com/CodeWith-Arsh/DocIntel)**
+- **[imiqbalstat](https://github.com/CodeWith-Arsh/imiqbalstat)**
+- **[EmployeeManagement](https://github.com/CodeWith-Arsh/EmployeeManagement)** — full-stack employee management system on .NET, ASP.NET Core Web API, EF Core, SQL Server and Angular.
+- **[qrats](https://github.com/CodeWith-Arsh/qrats)**
+- **[TimberTransport](https://github.com/CodeWith-Arsh/TimberTransport)**
+- **[dotnet-microservices](https://github.com/CodeWith-Arsh/dotnet-microservices)** — CRUD across microservices built with .NET.
+- **[freight-html-stripper](https://github.com/CodeWith-Arsh/freight-html-stripper)**
 
 ---
 
